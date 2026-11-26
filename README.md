@@ -5,7 +5,7 @@ A small notes app built with plain HTML, CSS and JavaScript. Write a title and s
 <img src="Screenshot 2026-11-26 at 06.47.58.png">
 <img src="Screenshot 2026-11-26 at 06.48.14.png">
 
-**Live demo:** 
+**Live demo:** https://ademola-o.github.io/Simple-Notes-App-Project/ 
 
 ## Features
 
